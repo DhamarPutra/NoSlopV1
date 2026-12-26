@@ -26,14 +26,14 @@ export const hero = {
   description:
     "Handcrafted sets of strawberries in Belgian chocolate. We create beautiful gifts that say what words can't.",
   cta: { label: "Order now", href: "#order" },
-  image: { src: "/images/hero.webp", width: 1040, height: 560, alt: "Chocolate-covered strawberries gift set" },
+  image: { src: import.meta.env.BASE_URL + "images/hero.webp", width: 1040, height: 560, alt: "Chocolate-covered strawberries gift set" },
 };
 
 export const about = {
   heading: "More than just dessert",
   // TODO: replace with the real paragraph before release (PRD 4.3).
   text: "[About text — to be provided]",
-  image: { src: "/images/about.webp", width: 520, height: 600, alt: "Shop counter with fresh strawberries" },
+  image: { src: import.meta.env.BASE_URL + "images/about.webp", width: 520, height: 600, alt: "Shop counter with fresh strawberries" },
 };
 
 export const benefits = {
@@ -68,21 +68,21 @@ export const giftSets: GiftSet[] = [
     name: "Base Set",
     description: "12 pcs. A light dessert for two",
     price: 1500,
-    image: "/images/set-base.webp",
+    image: import.meta.env.BASE_URL + "images/set-base.webp",
   },
   {
     id: "celebration",
     name: "Celebration Set",
     description: "12 pcs. A bright mix of flavors and decorations",
     price: 1800,
-    image: "/images/set-celebration.webp",
+    image: import.meta.env.BASE_URL + "images/set-celebration.webp",
   },
   {
     id: "double-chocolate",
     name: "Double Chocolate Set",
     description: "12 pcs. A luxurious gift for a special occasion",
     price: 2000,
-    image: "/images/set-double-chocolate.webp",
+    image: import.meta.env.BASE_URL + "images/set-double-chocolate.webp",
   },
 ];
 
@@ -90,10 +90,10 @@ export const reviews = {
   heading: "Your emotions, our inspiration",
   /** Placeholder rows — replace with real, consented reviews (PRD 4.6). */
   items: [
-    { id: "1", author: "[Customer name]", avatar: "/images/avatar-1.webp", rating: 5, text: "[Review text]" },
-    { id: "2", author: "[Customer name]", avatar: "/images/avatar-2.webp", rating: 5, text: "[Review text]" },
-    { id: "3", author: "[Customer name]", avatar: "/images/avatar-3.webp", rating: 5, text: "[Review text]" },
-    { id: "4", author: "[Customer name]", avatar: "/images/avatar-4.webp", rating: 5, text: "[Review text]" },
+    { id: "1", author: "[Customer name]", avatar: import.meta.env.BASE_URL + "images/avatar-1.webp", rating: 5, text: "[Review text]" },
+    { id: "2", author: "[Customer name]", avatar: import.meta.env.BASE_URL + "images/avatar-2.webp", rating: 5, text: "[Review text]" },
+    { id: "3", author: "[Customer name]", avatar: import.meta.env.BASE_URL + "images/avatar-3.webp", rating: 5, text: "[Review text]" },
+    { id: "4", author: "[Customer name]", avatar: import.meta.env.BASE_URL + "images/avatar-4.webp", rating: 5, text: "[Review text]" },
   ] satisfies Review[],
 };
 
@@ -111,7 +111,7 @@ export const faq = {
 export const orderForm = {
   heading: "Create an unforgettable moment right now",
   description: "Place your order and we'll make sure your gift is perfect.",
-  image: { src: "/images/order.webp", width: 480, height: 560, alt: "Gift set prepared for delivery" },
+  image: { src: import.meta.env.BASE_URL + "images/order.webp", width: 480, height: 560, alt: "Gift set prepared for delivery" },
   fields: {
     name: { label: "Your name", error: "Please enter your name" },
     phone: { label: "Phone", placeholder: "+7 (___) ___-__-__", error: "Please enter your full phone number" },
