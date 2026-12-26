@@ -1,0 +1,51 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@source "../index.html";
+
+@theme {
+  --color-*: initial;
+  --color-bg: #FFF8F8;
+  --color-bg-tint: #FBE3E3;
+  --color-surface: #FFFFFF;
+  --color-text: #2B1A1C;
+  --color-text-muted: #6B5557;
+  --color-placeholder: #7D6668;
+  --color-accent: #A8434B;
+  --color-accent-hover: #8C343C;
+  --color-line: #EBCFD0;
+  --color-input-border: #A08789;
+  --color-error: #B3261E;
+
+  --font-heading: "Forum", serif;
+  --font-body: "Source Sans 3", sans-serif;
+
+  --radius-*: initial;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  --shadow-*: initial;
+  --inset-shadow-*: initial;
+  --drop-shadow-*: initial;
+  --blur-*: initial;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.55;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  ::placeholder {
+    color: var(--color-placeholder);
+  }
+}

@@ -1,0 +1,7 @@
+/.qa
+/docs
+/node_modules
+/tests
+*.log
+*.md
+/dist
